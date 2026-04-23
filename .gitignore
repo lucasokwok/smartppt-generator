@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+vendor_lib/
+.vendor/
