@@ -1,0 +1,6 @@
+{
+  "default_template": "examples/template_exemplo.pptx",
+  "default_output_dir": "output",
+  "image_placeholder_prefix": "IMAGE_",
+  "image_missing_behavior": "error"
+}
